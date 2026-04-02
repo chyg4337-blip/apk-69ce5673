@@ -1,0 +1,23 @@
+{
+    "app_name": "BET PRO MAIN ",
+    "package_name": "com.betpromain.app",
+    "version": "1.0.0",
+    "version_code": 100,
+    "website_url": "https:\/\/thisisnot.trafarb.com\/admin\/login.php",
+    "orientation": "portrait",
+    "fullscreen": false,
+    "enable_splash": true,
+    "splash_color": "#6366f1",
+    "splash_duration": 2,
+    "offline_mode": false,
+    "back_button": true,
+    "file_downloads": true,
+    "push_notifications": true,
+    "google_services_json": null,
+    "firebase_service_account": null,
+    "description": "BET PRO MAIN provides secure access to the administrative login portal at https:\/\/thisisnot.trafarb.com\/admin\/login.php, streamlining management tasks on-the-go. With this app, authorized users can efficiently log in and manage their accounts from their Android devices.",
+    "build_id": "69ce5673af8a4_1775130227",
+    "app_icon_path": "\/var\/www\/html\/uploads\/app_icon_69ce5673af8a4_1775130227.png",
+    "splash_icon_path": "\/var\/www\/html\/uploads\/splash_icon_69ce5673af8a4_1775130227.png",
+    "created_at": "2026-04-02 11:43:48"
+}
